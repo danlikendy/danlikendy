@@ -78,6 +78,6 @@ Python · PyTorch · scikit-learn · LangChain · SQL · PostgreSQL · FastAPI �
 [habr.com/users/luvgreyair](https://habr.com/ru/users/luvgreyair) ·
 [kaggle.com/atsygantsov](https://www.kaggle.com/atsygantsov)
 
-`luvgreyair@vk.com`
+`luvgreyair@gmail.com`
 
 </div>
