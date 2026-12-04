@@ -1,22 +1,13 @@
 <!--
-  Put this file in a public repo named exactly: danlikendy/danlikendy
-
-  Also in GitHub Settings → Public profile:
+  GitHub Settings → Public profile (these are not in this file):
   - Name: Artem Tsygantsov
-  - Bio: Machine Learning Engineer · RAG, NLP, production Python
+  - Bio: Machine Learning Engineer · LLM, RAG, NLP · Python, PyTorch, SQL
+  - Company: leave empty. No current employer.
   - Location: Moscow, Russia
   - Website: https://tsygantsov.ru
-  - LinkedIn: in/tsygantsov
 
-  Pins (Customize your pins) — up to 6:
-  1. heart-risk-ml-project
-  2. text-to-image-search-projcet
-  3. teledom-retention-model-project
-  4. retail-retention-ml-project
-  5. marketplace-sales-ml-project
-  6. hr-analytics-ml-project
-
-  Stats: github-readme-stats.vercel.app is paused (503). Use shion.dev.
+  The text-to-image repo is still named text-to-image-search-projcet (typo).
+  Rename it in that repo's Settings, then update the link below.
 -->
 
 <div align="center">
@@ -24,15 +15,15 @@
 # Artem Tsygantsov
 
 **Machine Learning Engineer**  
-RAG · NLP · LLM integrations · ETL for ML
+LLM · RAG · NLP · Python · PyTorch · SQL · ETL for ML · model evaluation
 
-Moscow · [tsygantsov.ru](https://tsygantsov.ru) · [LinkedIn](https://www.linkedin.com/in/tsygantsov) · [Habr](https://habr.com/ru/users/luvgreyair)
+Moscow · [tsygantsov.ru](https://tsygantsov.ru) · [LinkedIn](https://www.linkedin.com/in/tsygantsov) · [Habr](https://habr.com/ru/users/luvgreyair) · [Kaggle](https://www.kaggle.com/atsygantsov)
 
 </div>
 
-I ship models and the data around them: retrieval, evaluation, Python services, SQL. Currently building [**Voicaj**](https://voicaj.ru) — speech and text become structured records (tasks, calendar, health, finance) via YandexGPT, LangChain, and intent-style routing. Previously: corporate RAG (~60% faster document search) and data-quality tooling (~40% fewer bad loads).
+Machine learning engineer with 4+ years in data-heavy software: predictive analytics, NLP, production LLM/RAG, ETL for ML, and model evaluation. Personal product: [**Voicaj**](https://voicaj.ru) — speech and text become structured records. Last role: machine learning engineer at Chieftain through November 2026 (corporate RAG, about 60% faster document search; data-quality tooling, about 40% fewer bad loads).
 
-M.S. Machine Learning @ [Finance University](https://www.fa.ru/) (2026–2028).
+M.S. Machine Learning Engineering (2026–2028) and B.S. IT Management in Business, [Finance University](https://www.fa.ru/).
 
 ---
 
@@ -41,14 +32,12 @@ M.S. Machine Learning @ [Finance University](https://www.fa.ru/) (2026–2028).
 | Project | Description | Link |
 | :--- | :--- | :--- |
 | **[Voicaj](https://voicaj.ru)** | Voice → structured life data. Next.js, Node/Express, PostgreSQL, Redis, YandexGPT + SpeechKit, Docker, GitHub Actions. | [voicaj.ru](https://voicaj.ru) |
-| **[Heart Risk ML](https://github.com/danlikendy/heart-risk-ml-project)** | Binary heart-attack risk from clinical tabular data. CatBoost + FastAPI. | [repo](https://github.com/danlikendy/heart-risk-ml-project) |
-| **[Text-to-Image Search](https://github.com/danlikendy/text-to-image-search-projcet)** | ResNet50 + TF-IDF + MLP · поиск фото по текстовому описанию. | [repo](https://github.com/danlikendy/text-to-image-search-projcet) |
-| **[TeleDom Retention](https://github.com/danlikendy/teledom-retention-model-project)** | TeleDom Retention Model — прогноз оттока абонентов (ROC-AUC 0.976). | [repo](https://github.com/danlikendy/teledom-retention-model-project) |
-| **[Retail Retention ML](https://github.com/danlikendy/retail-retention-ml-project)** | ML for e-commerce retention: purchase-activity decline, segmentation, personalized offers. | [repo](https://github.com/danlikendy/retail-retention-ml-project) |
-| **[Marketplace Sales ML](https://github.com/danlikendy/marketplace-sales-ml-project)** | ML for e-commerce retention: purchase-activity decline, segmentation, personalized offers. | [repo](https://github.com/danlikendy/marketplace-sales-ml-project) |
-| **[HR Analytics ML](https://github.com/danlikendy/hr-analytics-ml-project)** | HR analytics ML project (workforce / turnover modeling). | [repo](https://github.com/danlikendy/hr-analytics-ml-project) |
-
-Writing: [RAG without a trust policy](https://habr.com/ru/users/luvgreyair/) — rules vs materials, retrieval gates for product assistants.
+| **[Heart Risk ML](https://github.com/danlikendy/heart-risk-ml-project)** | Binary heart-attack risk from clinical tabular data. CatBoost + FastAPI. Not a medical device. | [repo](https://github.com/danlikendy/heart-risk-ml-project) |
+| **[Text-to-Image Search](https://github.com/danlikendy/text-to-image-search-projcet)** | Rank a photo catalog from an English caption. Frozen ResNet50 + MiniLM, MLP. Val MAE 0.163. | [repo](https://github.com/danlikendy/text-to-image-search-projcet) |
+| **[TeleDom Retention](https://github.com/danlikendy/teledom-retention-model-project)** | Telecom churn ranker. Gradient boosting + Optuna. Hold-out ROC-AUC 0.912. | [repo](https://github.com/danlikendy/teledom-retention-model-project) |
+| **[Retail Retention ML](https://github.com/danlikendy/retail-retention-ml-project)** | E-commerce retention ranker: who is cooling off and still worth a coupon. Hold-out F1 0.794 / ROC-AUC 0.884. | [repo](https://github.com/danlikendy/retail-retention-ml-project) |
+| **[Marketplace Sales ML](https://github.com/danlikendy/marketplace-sales-ml-project)** | Apparel CRM ranker: purchase in the next 90 days. Hold-out ROC-AUC 0.760. | [repo](https://github.com/danlikendy/marketplace-sales-ml-project) |
+| **[HR Analytics ML](https://github.com/danlikendy/hr-analytics-ml-project)** | Workforce and turnover modeling. | [repo](https://github.com/danlikendy/hr-analytics-ml-project) |
 
 ---
 
