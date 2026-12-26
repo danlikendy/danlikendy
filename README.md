@@ -19,25 +19,25 @@ Moscow · [tsygantsov.ru](https://tsygantsov.ru) · [LinkedIn](https://www.linke
 
 </div>
 
-Machine learning engineer with 4+ years in data-heavy software: predictive analytics, NLP, production LLM/RAG, ETL for ML, and model evaluation. Personal product: [**Voicaj**](https://voicaj.ru) — speech and text become structured records. Last role: machine learning engineer at Chieftain through November 2026 (corporate RAG, about 60% faster document search; data-quality tooling, about 40% fewer bad loads).
+I build ML pipelines and retrieval systems. My [research](https://tsygantsov.ru/research) focuses on a practical question: how can we check whether a model does what we claim? I study evaluation leakage, calibration under class imbalance, and evidence retrieval for agents. I am exploring formal verification of ML algorithms.
 
-M.S. Machine Learning Engineering (2026–2028) and B.S. IT Management in Business, [Finance University](https://www.fa.ru/).
+I worked on enterprise document retrieval and data quality at Chieftain through November 2026. My product Voicaj turns voice and text into structured records.
 
----
+M.S. in Machine Learning Engineering, 2026–2028 (in progress) · B.S. in IT Management in Business · [Financial University](https://www.fa.ru/)
 
-### Selected work
+### Selected research and engineering
 
-| Project | Description | Link |
-| :--- | :--- | :--- |
-| **[Voicaj](https://voicaj.ru)** | Voice → structured life data. Next.js, Node/Express, PostgreSQL, Redis, YandexGPT + SpeechKit, Docker, GitHub Actions. | [voicaj.ru](https://voicaj.ru) |
-| **[Heart Risk ML](https://github.com/danlikendy/heart-risk-ml-project)** | Binary heart-attack risk from clinical tabular data. CatBoost + FastAPI. Not a medical device. | [repo](https://github.com/danlikendy/heart-risk-ml-project) |
-| **[Text-to-Image Search](https://github.com/danlikendy/text-to-image-search-project)** | Rank a photo catalog from an English caption. Frozen ResNet50 + MiniLM, MLP. Val MAE 0.163. | [repo](https://github.com/danlikendy/text-to-image-search-project) |
-| **[TeleDom Retention](https://github.com/danlikendy/teledom-retention-model-project)** | Telecom churn ranker. Gradient boosting + Optuna. Hold-out ROC-AUC 0.912. | [repo](https://github.com/danlikendy/teledom-retention-model-project) |
-| **[Retail Retention ML](https://github.com/danlikendy/retail-retention-ml-project)** | E-commerce retention ranker: who is cooling off and still worth a coupon. Hold-out F1 0.794 / ROC-AUC 0.884. | [repo](https://github.com/danlikendy/retail-retention-ml-project) |
-| **[Marketplace Sales ML](https://github.com/danlikendy/marketplace-sales-ml-project)** | Apparel CRM ranker: purchase in the next 90 days. Hold-out ROC-AUC 0.760. | [repo](https://github.com/danlikendy/marketplace-sales-ml-project) |
-| **[HR Analytics ML](https://github.com/danlikendy/hr-analytics-ml-project)** | Workforce and turnover modeling. | [repo](https://github.com/danlikendy/hr-analytics-ml-project) |
+| Project | Question | Evidence |
+|---|---|---|
+| [Class Imbalance Lab](https://github.com/danlikendy/class-imbalance-project) | When does class weighting leave a model unchanged? | [Paired experiments](https://github.com/danlikendy/class-imbalance-project/blob/main/results/balanced.csv) |
+| [EditSlice](https://github.com/danlikendy/google-agent-project) | Which functions should a coding agent read first? | [SWE-bench Lite study](https://github.com/danlikendy/google-agent-project/blob/main/paper/writeup.md) |
+| [ETL for ML](https://github.com/danlikendy/etl-for-ml) | Can we detect overlapping examples before training? | [Pipeline walkthrough](https://danlikendy.github.io/etl-for-ml/) |
+| [Retail retention](https://github.com/danlikendy/retail-retention-ml-project) | How many declines can six features identify? | [Model and test counts](https://github.com/danlikendy/retail-retention-ml-project/blob/main/docs/model.json) |
+| [Evidence-aware RAG](https://github.com/danlikendy/consultation-bot-tg-project) | When should a retrieval assistant abstain? | [Experiment runner](https://github.com/danlikendy/consultation-bot-tg-project/blob/main/experiments/run_experiments.py) |
 
----
+### Learning tools
+
+I also build bilingual practice tools for [IELTS Academic](https://danlikendy.github.io/ielts-learn-project/) and the [GRE General Test](https://danlikendy.github.io/gre-learn-project/).
 
 ### Stack
 
