@@ -39,7 +39,7 @@ M.S. in Machine Learning Engineering, 2026–2028 (in progress) · B.S. in IT Ma
 
 [Browse all 26 studies](https://danlikendy.github.io/danlikendy/) or try one of these examples.
 
-[Attention weights](https://danlikendy.github.io/attentify_project/) · [Classification thresholds](https://danlikendy.github.io/learn-tracks/threshold.html) · [Engagement aggregation](https://danlikendy.github.io/parsing_bot_tg_project/)
+[Attention weights](https://danlikendy.github.io/attentify-project/) · [Classification thresholds](https://danlikendy.github.io/learn-tracks/threshold.html) · [Engagement aggregation](https://danlikendy.github.io/parsing-bot-tg-project/)
 
 ### Learning tools
 
