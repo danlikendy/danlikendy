@@ -1,13 +1,3 @@
-<!--
-  GitHub Settings → Public profile (these are not in this file):
-  - Name: Artem Tsygantsov
-  - Bio: Machine Learning Engineer · LLM, RAG, NLP · Python, PyTorch, SQL
-  - Company: leave empty. No current employer.
-  - Location: Moscow, Russia
-  - Website: https://tsygantsov.ru
-
--->
-
 <div align="center">
 
 # Artem Tsygantsov
@@ -31,15 +21,15 @@ M.S. in Machine Learning Engineering, 2026–2028 (in progress) · B.S. in IT Ma
 |---|---|---|
 | [Class Imbalance Lab](https://github.com/danlikendy/class-imbalance-project) | When does class weighting leave a model unchanged? | [Paired experiments](https://github.com/danlikendy/class-imbalance-project/blob/main/results/balanced.csv) |
 | [EditSlice](https://github.com/danlikendy/google-agent-project) | Which functions should a coding agent read first? | [SWE-bench Lite study](https://github.com/danlikendy/google-agent-project/blob/main/paper/writeup.md) |
-| [ETL for ML](https://github.com/danlikendy/etl-for-ml) | Can we detect overlapping examples before training? | [Pipeline walkthrough](https://danlikendy.github.io/etl-for-ml/) |
-| [Retail retention](https://github.com/danlikendy/retail-retention-ml-project) | How many declines can six features identify? | [Try the model](https://danlikendy.github.io/retail-retention-ml-project/) · [Test counts](https://github.com/danlikendy/retail-retention-ml-project/blob/main/docs/model.json) |
-| [Evidence-aware RAG](https://github.com/danlikendy/consultation-bot-tg-project) | When should a retrieval assistant abstain? | [Try routing](https://danlikendy.github.io/consultation-bot-tg-project/) · [Experiment runner](https://github.com/danlikendy/consultation-bot-tg-project/blob/main/experiments/run_experiments.py) |
+| [ETL for ML](https://github.com/danlikendy/etl-for-ml) | Which events were available at the training cutoff? | [Pipeline walkthrough](https://danlikendy.github.io/etl-for-ml/) |
+| [Retail retention](https://github.com/danlikendy/retail-retention-ml-project) | What does tuning a cutoff cost in missed declines? | [Try the model](https://danlikendy.github.io/retail-retention-ml-project/) · [Five held-out folds](https://github.com/danlikendy/retail-retention-ml-project/blob/main/docs/folds.json) |
+| [Evidence-aware RAG](https://github.com/danlikendy/consultation-bot-tg-project) | When should a retrieval assistant abstain? | [Check a passage](https://danlikendy.github.io/consultation-bot-tg-project/) · [Experiment runner](https://github.com/danlikendy/consultation-bot-tg-project/blob/main/experiments/run_experiments.py) |
 
 ### Interactive studies
 
-[Browse all 26 studies](https://danlikendy.github.io/danlikendy/) or try one of these examples.
+[Browse all 27 studies](https://danlikendy.github.io/danlikendy/) or try one of these examples.
 
-[Attention weights](https://danlikendy.github.io/attentify-project/) · [Classification thresholds](https://danlikendy.github.io/learn-tracks/threshold.html) · [Engagement aggregation](https://danlikendy.github.io/parsing-bot-tg-project/)
+[Decoder masking](https://danlikendy.github.io/attentify-project/) · [Classification thresholds](https://danlikendy.github.io/learn-tracks/threshold.html) · [Engagement aggregation](https://danlikendy.github.io/parsing-bot-tg-project/)
 
 ### Learning tools
 
